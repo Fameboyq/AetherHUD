@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "aetherhud",
+  "version": "${version}",
+  "name": "AetherHUD",
+  "description": "Minimalist client-side HUD, drag-and-drop editor, armor durability, Nether coordinates, smooth scroll zoom, and Fullbright for Minecraft 26.3.",
+  "authors": [
+    "Fameboyq"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Fameboyq/AetherHUD",
+    "sources": "https://github.com/Fameboyq/AetherHUD",
+    "issues": "https://github.com/Fameboyq/AetherHUD/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/aetherhud/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fameboyq.aetherhud.client.AetherHudClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "aetherhud.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
